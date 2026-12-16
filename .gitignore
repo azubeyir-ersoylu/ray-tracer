@@ -1,0 +1,18 @@
+# Build outputs
+*.o
+*.obj
+*.exe
+raytracer
+test_vec3
+build/
+
+# Scratch renders (the curated ones live in images/)
+*.ppm
+/*.png
+
+# Editor / OS files
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
